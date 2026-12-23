@@ -1,0 +1,59 @@
+/* Bright: white and blue. Dark: black and mustard gold. */
+:root{color-scheme:light;--bg:#fff;--panel:#eef4fb;--ink:#1d2a3a;--mute:#566779;--main:#2f639c;--on:#fff;--line:#cfdeed;--hi:#f3dfa0;--hiink:#4a3a08;--ok:#2c7a5b;--okbg:#e4f3ec;--no:#9c4a3c;--nobg:#f9ebe7}
+:root[data-look=dark]{color-scheme:dark;--bg:#100f0d;--panel:#1c1a16;--ink:#f0e9da;--mute:#b0a68f;--main:#dcae45;--on:#191406;--line:#3a352b;--hi:#4b3b14;--hiink:#f7e3ac;--ok:#8fcfae;--okbg:#172a20;--no:#eda693;--nobg:#33201b}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Mukta Malar","Noto Sans Tamil",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Arima","Mukta Malar","Noto Sans Tamil",system-ui,sans-serif;line-height:1.25;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:clamp(23px,3.4vw,29px)}h3{font-size:20px}
+p{margin:.5em 0;max-width:66ch}a{color:var(--main)}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--main);outline-offset:3px}
+.w{max-width:980px;margin:auto;padding:0 18px}main{padding:26px 0 60px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+header .w{display:flex;align-items:center;gap:4px;flex-wrap:nowrap}header a{color:var(--ink);text-decoration:none;padding:14px 10px;font-weight:700}header a[aria-current=page]{color:var(--main);box-shadow:inset 0 -3px var(--main)}
+header button{margin-left:auto}
+button,.btn{font:700 16px/1.3 "Mukta Malar","Noto Sans Tamil",sans-serif;min-height:46px;padding:9px 18px;border-radius:10px;border:1.5px solid var(--main);background:var(--main);color:var(--on);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+.q{background:transparent;color:var(--main)}button:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{color:var(--mute);font-size:16px}
+/* home */
+.top{display:grid;grid-template-columns:1fr 250px;gap:30px;align-items:center;margin-bottom:26px}.top svg{width:100%;height:auto}.top p{font-size:18px}
+@media(max-width:700px){.top{grid-template-columns:1fr 104px;gap:14px}.go{grid-column:1/-1}.go .btn{width:100%}}
+.path{list-style:none;margin:14px 0 34px;padding:0}.path li{border-top:1px solid var(--line)}.path li:last-child{border-bottom:1px solid var(--line)}
+.path a{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:14px 6px;color:var(--ink);text-decoration:none;align-items:center}.path a:hover{background:var(--panel)}
+.path b{font:700 20px/1.35 "Arima","Mukta Malar",sans-serif}.path span{color:var(--mute);font-size:16px}.path em{font-style:normal;font-weight:700;color:var(--main);grid-column:2;grid-row:1/3;text-align:right;white-space:nowrap}
+.meter{height:7px;background:var(--line);border-radius:9px;overflow:hidden;margin:7px 0 2px;grid-column:1}.meter i{display:block;height:100%;background:var(--main)}
+.go{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;grid-column:1/-1}.count{font-size:20px}.count b{font:700 44px/1 "Arima","Mukta Malar",sans-serif;color:var(--main)}
+.wk li{display:grid;grid-template-columns:180px 1fr;gap:4px 18px}.wk a{display:inline-block;padding:4px 0}@media(max-width:600px){.wk li{grid-template-columns:minmax(0,1fr)}}
+.dayh{margin-top:18px}.dayh .note{font-family:"Mukta Malar",sans-serif;font-weight:400}.dayh+.path{margin:6px 0 10px}.ses{display:grid;grid-template-columns:46px 1fr;gap:8px;padding:2px 0}.ses i{font-style:normal;color:var(--mute);padding-top:4px}
+/* paper instruction */
+.inst{background:var(--panel);border-radius:10px;padding:14px 18px;margin:16px 0}.inst p{margin:0;max-width:none}.inst p:first-child{font-weight:700}
+.n{display:inline-block;background:var(--hi);color:var(--hiink);border-radius:20px;padding:1px 12px;font-size:15px;font-weight:700}
+/* quiz */
+.quiz{border:1.5px solid var(--line);border-radius:14px;padding:clamp(16px,3.5vw,28px);margin:18px 0}
+.quiz .meter{margin:0 0 16px}.qq{font-size:22px;font-weight:700;line-height:1.5;margin:10px 0 2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:14px 0}
+.opts button{background:var(--bg);color:var(--ink);border-color:var(--line);font-size:18px;font-weight:500;min-height:56px}.opts button:hover:enabled{border-color:var(--main);background:var(--panel)}.opts button:disabled{opacity:1}
+.opts .ok{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}.opts .no{background:var(--nobg);border-color:var(--no);color:var(--no)}.opts .on{border-color:var(--main);background:var(--hi);color:var(--hiink)}
+.fb{min-height:52px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two .opts{grid-template-columns:minmax(0,1fr);margin:6px 0;align-content:start}.opts button{padding:9px 10px;overflow-wrap:anywhere}
+/* mock test */
+.a{color:var(--main)}fieldset{border:0;border-bottom:1px solid var(--line);margin:0;padding:12px 0}legend{font-weight:700;font-size:18px;padding:0}.ch{display:flex;flex-wrap:wrap;gap:4px 22px}.ch label{display:flex;gap:9px;align-items:center;min-height:44px;cursor:pointer}.ch input{width:21px;height:21px;accent-color:var(--main);flex:none}
+.mt{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center;font-size:18px}select{font:16px/1.4 "Mukta Malar","Noto Sans Tamil",sans-serif;min-height:44px;width:100%;padding:6px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.res{margin:4px 0 0}
+.clock{display:flex;gap:16px;align-items:center;margin:12px 0}.clock b{font-size:22px;font-variant-numeric:tabular-nums}form button{margin-top:20px}summary{cursor:pointer;font-weight:700;padding:10px 0}#app h2{margin-top:26px}
+/* letter sheet */
+.sheet{background:var(--panel);border-radius:10px;padding:20px clamp(14px,3.5vw,34px) 24px}.sheet p{margin:0;max-width:none}.sheet .r{margin-left:auto;width:max-content}
+.ln{border-bottom:1px solid var(--line);padding:6px 0 3px}.ln small{display:block;color:var(--mute);font-size:15px;line-height:1.4}.gap{display:inline-block;min-width:92px;border-bottom:2px solid var(--main);text-align:center;color:var(--main);font-weight:700}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:18px;flex-wrap:wrap}.box{border:1.5px solid var(--mute);padding:9px 14px;min-width:190px;white-space:pre-line;line-height:1.45}
+.steps{display:flex;gap:8px;overflow-x:auto;margin:16px 0;padding:3px}.steps button{flex:none}.steps button[aria-pressed=false]{background:transparent;color:var(--main)}
+.list{list-style:none;padding:0;margin:8px 0}.list li{border-bottom:1px solid var(--line);padding:9px 0}.list small{display:block;color:var(--mute);font-size:15px}
+.ck label{display:flex;gap:12px;padding:7px 0;cursor:pointer}.ck input{width:23px;height:23px;margin-top:2px;accent-color:var(--main);flex:none}
+.sub{display:grid;gap:14px;max-width:700px}.f{font-weight:700;display:block;margin-bottom:4px}.pass{white-space:pre-line}
+.msg{border-left:4px solid var(--main);background:var(--bg);padding:6px 12px;margin:10px 0}.msg small{display:block;color:var(--mute);font-size:15px}.msg .ln:last-child{border-bottom:0}
+.num{display:inline-grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--main);color:var(--on);font:700 14px/1 "Mukta Malar",sans-serif;margin-right:8px;vertical-align:2px}.bl{width:38%}.sheet .r.bl{width:38%}.bl .ln,.sheet>.ln:only-child{border-color:var(--mute)}.foot>:last-child{margin-left:auto}
+.fsteps{padding-left:26px;margin:18px 0}.fsteps li{padding:7px 0}.fsteps li::marker{color:var(--main);font-weight:700}.fsteps span{display:block}
+.done{color:var(--ok);font-weight:700}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:480px){header .w{padding:0 6px;gap:0}header a{padding:14px 5px;font-size:14px;white-space:nowrap}header button{padding:8px;font-size:13px;white-space:nowrap}}
+/* odd one out meanings */
+.opts button:has(small){flex-direction:column;flex-wrap:nowrap}.opts button small{display:block;font-weight:400;font-size:15px;line-height:1.35;font-family:"Mukta Malar",sans-serif}
+.wds{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 14px;margin-bottom:4px}.wds .odd{color:var(--main);font-weight:700}.list .wds small,.wds small{display:block;color:var(--mute);font-size:15px;font-weight:400;line-height:1.35}@media(max-width:600px){.wds{grid-template-columns:1fr 1fr}}
